@@ -28,7 +28,7 @@ Topologi terdiri dari:
 ### DHCP
 
 - Konfigurasi DHCP server/pool
-- DHCP Relay (jika diperlukan untuk跨 VLAN)
+- DHCP Relay (jika diperlukan untuk antar VLAN)
 
 > Detail lengkap ada di [Makalah Jaringan Komputer.pdf](Makalah%20Jaringan%20Komputer.pdf)
 
@@ -46,4 +46,4 @@ Topologi terdiri dari:
 
 ## 📜 Lisensi
 
-Proyek ini dibuat untuk keperluan akademik / praktikum mata kuliah Jaringan Komputer.
+Distribusi di bawah lisensi **MIT License**. Lihat [LICENSE](LICENSE) untuk detail lengkap.
